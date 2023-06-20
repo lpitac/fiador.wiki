@@ -36,8 +36,8 @@ Tipos de plantillas:
 * panoramica (vista de 360 grados)
 * registro (sólo metadatos)
 * archivo (página genérica)
-* postal: permite incluir diferentes imágenes de un mismo objeto. 
-* recopilación: permite incluir varios archivos (en cualquiera de los formatos admitidos) relacionados entre sí. 
+* postal (permite incluir diferentes imágenes de un mismo objeto) 
+* recopilación: (permite incluir varios archivos, en cualquiera de los formatos admitidos, relacionados entre sí) 
 
 Los objetos digitales que usen las plantillas "postal" o "recopilación" deben ser descritas en el CSV de una forma muy concreta. [Pulse para obtener más detalles]
 
@@ -49,19 +49,33 @@ El campo de título se utiliza para indicar el nombre del objeto digital. Este d
 
 `Valor de ejemplo: Postal Arsenal de Ferrol (1906)`
 
-### autor
+### _autor_
 
-### fecha	
+`Valor de ejemplo: Casa Leira`
 
-### descripcion	
+### _fecha_
+
+`Valor de ejemplo: 1906`
+
+### _descripcion_
+
+`Valor de ejemplo: Postal editada en 1906 por Casa Leira en la que se muestra un vista del Arsenal de Ferrol`
 
 ### _tema_
 
+`Valor de ejemplo: Ferrol; arsenal; tarjeta postal; fototipia`
+
 ### _idioma_
+
+`Valor de ejemplo: Español`
 
 ### _fuente_
 
+`Valor de ejemplo: Biblioteca Nacional de España`
+
 ### _licencia_
+
+`Valor de ejemplo: Copyright BNE`
 
 ## Campos opcionales
 
