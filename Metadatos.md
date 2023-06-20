@@ -18,51 +18,13 @@ Los objetos sin un _objectid_ no se mostrarán en la colección.
 
 Los objetos con _objectid_ no único se sobrescribirán.
 
-Valor de ejemplo: **id000001**
+`Valor de ejemplo: **id000001**`
 
 ### _nombre de archivo_	
 
 ### _parentid_	
 
 ### _display_template_	
-
-### _object_location_	
-
-### _image_small_	
-
-### _image_thumb_
-
-### _titulo_	
-El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras o números que lo identifiquen. El título no es técnicamente necesario, pero si no se indica se verán áreas en blanco en la plantilla.
-autor	
-
-### fecha	
-
-### descripcion	
-
-tema	
-
-idioma	
-
-fuente	
-
-licencia	
-
-localizacion	
-
-latitud	longitud	
-
-image_alt_text	
-
-object_transcript
-
-
-Valor de ejemplo: **Postal Arsenal de Ferrol (1906)**
-
-## Campos recomendados
-Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
-
-### Display_template
 Este campo se utiliza para elegir el tipo de plantilla de página que se usará para representar cada objeto digital. 
 Si se deja en blanco, se utilizará una plantilla genérica.
 
@@ -78,3 +40,45 @@ Tipos de plantillas:
 * recopilación: permite incluir varios archivos (en cualquiera de los formatos admitidos) relacionados entre sí. 
 
 Los objetos digitales que usen las plantillas "postal" o "recopilación" deben ser descritas en el CSV de una forma muy concreta. [Pulse para obtener más detalles]
+
+### _titulo_	
+El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras o números que lo identifiquen. El título no es técnicamente necesario, pero si no se indica se verán áreas en blanco en la plantilla.
+autor
+
+`Valor de ejemplo: **Postal Arsenal de Ferrol (1906)**	`
+
+### fecha	
+
+### descripcion	
+
+### _tema	_
+
+### _idioma	_
+
+### _fuente	_
+
+### _licencia	_
+
+### _localizacion	_
+
+### _latitud	longitud	_
+
+### _image_alt_text	_
+
+### _object_transcript_
+
+### _object_location_	
+
+### _image_small_	
+
+### _image_thumb_
+
+
+
+
+
+
+## Campos recomendados
+Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
+
+
