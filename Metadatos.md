@@ -9,7 +9,7 @@ Lo más recomendable es que hagas una __copia de esta plantilla__ y la guardes e
 
 Una vez editada, descárgala en formato __CSV__ a tu equipo.
 
-## Campos obligatorios
+## Campos "obligatorios"
 
 ### _objectiD_
 Este es el campo que se utiliza para identificar cada objeto digital de la colección. Debe ser una cadena única, toda en minúsculas sin espacios ni caracteres especiales, ya que se utilizará para formar la URL del elemento. Los números, guiones "-"  y guiones bajos "_" están admitidos, pero no las barras diagonales "/".
@@ -18,7 +18,7 @@ Los objetos sin un _objectid_ no se mostrarán en la colección.
 
 Los objetos con _objectid_ no único se sobrescribirán.
 
-`Valor de ejemplo: **id000001**`
+`Valor de ejemplo: id000001`
 
 ### _nombre de archivo_	
 
@@ -41,44 +41,42 @@ Tipos de plantillas:
 
 Los objetos digitales que usen las plantillas "postal" o "recopilación" deben ser descritas en el CSV de una forma muy concreta. [Pulse para obtener más detalles]
 
+## Campos recomendados
+Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
+
 ### _titulo_	
 El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras o números que lo identifiquen. El título no es técnicamente necesario, pero si no se indica se verán áreas en blanco en la plantilla.
-autor
 
-`Valor de ejemplo: **Postal Arsenal de Ferrol (1906)**	`
+`Valor de ejemplo: Postal Arsenal de Ferrol (1906)`
+
+### autor
 
 ### fecha	
 
 ### descripcion	
 
-### _tema	_
+### _tema_
 
-### _idioma	_
+### _idioma_
 
-### _fuente	_
+### _fuente_
 
-### _licencia	_
+### _licencia_
 
-### _localizacion	_
+## Campos opcionales
 
-### _latitud	longitud	_
+### _localizacion_
 
-### _image_alt_text	_
+### _latitud	longitud_
+
+### _image_alt_text_
 
 ### _object_transcript_
+
+## Campos automáticos (y ocultos)
 
 ### _object_location_	
 
 ### _image_small_	
 
 ### _image_thumb_
-
-
-
-
-
-
-## Campos recomendados
-Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
-
-
