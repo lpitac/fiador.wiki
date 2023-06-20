@@ -31,7 +31,7 @@ Los objetos con _objectid_ no único se sobrescribirán.
 
 `Valor de ejemplo: id000001`
 
-### _display_template_	
+#### _display_template_	
 Este campo se utiliza para elegir el tipo de plantilla de página que se usará para representar cada objeto digital. 
 Si se deja en blanco, se utilizará una plantilla genérica.
 
@@ -50,56 +50,74 @@ Los objetos digitales que usen las plantillas "postal" o "recopilación" deben s
 
 `Valor de ejemplo: imagen`
 
-## Campos recomendados
+### Campos recomendados
 Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
 
-### _titulo_	
+#### _titulo_	
 El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras o números que lo identifiquen. El título no es técnicamente necesario, pero si no se indica se verán áreas en blanco en la plantilla.
 
 `Valor de ejemplo: Postal Arsenal de Ferrol (1906)`
 
-### _autor_
+#### _autor_
 
 `Valor de ejemplo: Casa Leira`
 
-### _fecha_
+#### _fecha_
 
 `Valor de ejemplo: 1906`
 
-### _descripcion_
+#### _descripcion_
 
 `Valor de ejemplo: Postal editada en 1906 por Casa Leira en la que se muestra un vista del Arsenal de Ferrol`
 
-### _tema_
+#### _tema_
 
 `Valor de ejemplo: Ferrol; arsenal; tarjeta postal; fototipia`
 
-### _idioma_
+#### _idioma_
 
 `Valor de ejemplo: Español`
 
-### _fuente_
+#### _fuente_
 
 `Valor de ejemplo: Biblioteca Nacional de España`
 
-### _licencia_
+#### _licencia_
 
 `Valor de ejemplo: Copyright BNE`
 
-## Campos opcionales
+### Campos opcionales
 
-### _localizacion_
+#### _localizacion_
 
-### _latitud	longitud_
+`Valor de ejemplo: Ferrol`
 
-### _image_alt_text_
+#### _latitud_
 
-### _object_transcript_
+`Valor de ejemplo:`
 
-## Campos automáticos (y ocultos)
+#### _longitud_
 
-### _object_location_	
+`Valor de ejemplo:`
 
-### _image_small_	
+#### _image_alt_text_
 
-### _image_thumb_
+`Valor de ejemplo: Fotografía del Arsenal de Ferrol`
+
+#### _object_transcript_
+
+`Valor de ejemplo:`
+
+### Campos automáticos (y ocultos)
+
+#### _object_location_
+
+`Valor de ejemplo:/objects/id00001_1.jpg`
+
+#### _image_small_	
+
+`Valor de ejemplo:/objects/id00001_1.jpg`
+
+#### _image_thumb_
+
+`Valor de ejemplo:/objects/id00001_1.jpg`
