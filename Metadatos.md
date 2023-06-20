@@ -1,4 +1,4 @@
-# Formato
+## Formato
 [__Fiador__](https://purl.org/fiador/exe) utiliza el formato **CSV** para hilar los objetos digitales con sus metadatos. 
 
 Para facilitar su edición se ha creado una _**plantilla de prueba** en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
