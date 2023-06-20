@@ -2,21 +2,29 @@
 
 # Formato
 Debes tener los __metadatatos__ de tu colección en formato __CSV__ siguiendo la __plantilla__ __de__ __prueba__ publicada en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
-Lo más recomendable es que hagas una __copia de esta plantilla__ y la guardes en tu cuenta de __Google Drive__. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). Una vez editada, descárgala en formato __CSV__ a tu equipo.
+
+Lo más recomendable es que hagas una __copia de esta plantilla__ y la guardes en tu cuenta de __Google Drive__. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
+
+Una vez editada, descárgala en formato __CSV__ a tu equipo.
 
 ## Campos obligatorios
 
 ### ObjectID
-Este es el campo que se utiliza para identificar cada objeto. Debe ser una cadena única, toda en minúsculas sin espacios ni caracteres especiales, ya que se utilizará para formar la URL del elemento. Los guiones "-"  y guiones bajos "_" están admitidos, pero no las barras diagonales "/".
-Los objetos sin un objectid no se mostrarán en la colección. Los objetos con objectid no único se sobrescribirán.
-Valor de ejemplo: coll002
+Este es el campo que se utiliza para identificar cada objeto digital de la colección. Debe ser una cadena única, toda en minúsculas sin espacios ni caracteres especiales, ya que se utilizará para formar la URL del elemento. Los números, guiones "-"  y guiones bajos "_" están admitidos, pero no las barras diagonales "/".
+
+Los objetos sin un _objectid_ no se mostrarán en la colección. 
+
+Los objetos con _objectid_ no único se sobrescribirán.
+
+Valor de ejemplo: **id000001**
 
 ### Título 
-El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras que lo identifiquen. El título no es técnicamente necesaria, pero si no se indica se verán áreas en blanco en la plantilla.
-Valor de ejemplo: Haystack Rock
+El campo de título se utiliza para indicar el nombre del objeto digital. Este debe ser un conjunto corto y descriptivo de palabras o números que lo identifiquen. El título no es técnicamente necesario, pero si no se indica se verán áreas en blanco en la plantilla.
+
+Valor de ejemplo: **Postal Arsenal de Ferrol (1906)**
 
 ## Campos recomendados
-Los campos descritos en esta sección no son obligatorios, ¡pero son muy recomendables!
+Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
 
 ### Display_template
 Este campo se utiliza para elegir el tipo de plantilla de página que se usará para representar cada objeto digital. 
@@ -29,7 +37,7 @@ Tipos de plantillas:
 * audio
 * panoramica (vista de 360 grados)
 * registro (sólo metadatos)
-* archivo: página genérica
+* archivo (página genérica)
 * postal: permite incluir diferentes imágenes de un mismo objeto. 
 * recopilación: permite incluir varios archivos (en cualquiera de los formatos admitidos) relacionados entre sí. 
 
