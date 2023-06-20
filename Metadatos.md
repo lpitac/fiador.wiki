@@ -1,13 +1,16 @@
-[__Fiador 1.1__](https://purl.org/fiador/exe) utiliza la plantilla [___Exposición Virtual___](https://github.com/lpitac/exposicion) para hilar los objetos digitales con sus metadatos.
-
 # Formato
-Debes tener los __metadatatos__ de tu colección en formato __CSV__ siguiendo la __plantilla__ __de__ __prueba__ publicada en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
+[__Fiador__](https://purl.org/fiador/exe) utiliza el formato **CSV** para hilar los objetos digitales con sus metadatos. 
+
+Para facilitar su edición se ha creado una _**plantilla de prueba** en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
 
 ![](https://github.com/lpitac/fiador/blob/main/capturas/metadatos_google_sheets.svg)
 
-Lo más recomendable es que hagas una __copia de esta plantilla__ y la guardes en tu cuenta de __Google Drive__. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
+Lo más recomendable es que hagas una **copia de esta plantilla** y la guardes en tu cuenta de **Google Driv**e. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
 
-Una vez editada, descárgala en formato __CSV__ a tu equipo.
+Una vez editada, tan solo deberás descargarla en formato **CSV** a tu equipo e indicar su ruta de acceso en **Fiador**.
+
+# Campos
+A continuación se describen los campos que forman parte de la **plantilla de prueba** publicada en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing).
 
 ## Campos "obligatorios"
 
