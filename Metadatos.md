@@ -1,31 +1,35 @@
 ## Formato
 [__Fiador__](https://purl.org/fiador/exe) utiliza el formato **CSV** para hilar los objetos digitales con sus metadatos. 
 
-Para facilitar su edición se ha creado una _**plantilla de prueba** en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
+Para facilitar su edición se ha creado una **plantilla de prueba** en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
 
 ![](https://github.com/lpitac/fiador/blob/main/capturas/metadatos_google_sheets.svg)
 
-Lo más recomendable es que hagas una **copia de esta plantilla** y la guardes en tu cuenta de **Google Driv**e. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
+Lo más recomendable es que hagas una **copia de esta plantilla** y la guardes en tu cuenta de **Google Drive**. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
 
 Una vez editada, tan solo deberás descargarla en formato **CSV** a tu equipo e indicar su ruta de acceso en **Fiador**.
 
-# Campos
+## Campos
 A continuación se describen los campos que forman parte de la **plantilla de prueba** publicada en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing).
 
-## Campos "obligatorios"
+### Campos "obligatorios"
 
-### _objectiD_
+#### _objectiD_
 Este es el campo que se utiliza para identificar cada objeto digital de la colección. Debe ser una cadena única, toda en minúsculas sin espacios ni caracteres especiales, ya que se utilizará para formar la URL del elemento. Los números, guiones "-"  y guiones bajos "_" están admitidos, pero no las barras diagonales "/".
 
 Los objetos sin un _objectid_ no se mostrarán en la colección. 
 
 Los objetos con _objectid_ no único se sobrescribirán.
 
+`Valor de ejemplo: id000001_1`
+
+#### _nombre de archivo_
+
+`Valor de ejemplo: id000001.jpg`	
+
+#### _parentid_	
+
 `Valor de ejemplo: id000001`
-
-### _nombre de archivo_	
-
-### _parentid_	
 
 ### _display_template_	
 Este campo se utiliza para elegir el tipo de plantilla de página que se usará para representar cada objeto digital. 
@@ -43,6 +47,8 @@ Tipos de plantillas:
 * recopilación: (permite incluir varios archivos, en cualquiera de los formatos admitidos, relacionados entre sí) 
 
 Los objetos digitales que usen las plantillas "postal" o "recopilación" deben ser descritas en el CSV de una forma muy concreta. [Pulse para obtener más detalles]
+
+`Valor de ejemplo: imagen`
 
 ## Campos recomendados
 Los campos descritos en esta sección no son obligatorios pero sí muy recomendables.
