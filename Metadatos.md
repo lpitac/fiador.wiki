@@ -3,6 +3,8 @@
 # Formato
 Debes tener los __metadatatos__ de tu colección en formato __CSV__ siguiendo la __plantilla__ __de__ __prueba__ publicada en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
 
+![](https://github.com/lpitac/fiador/blob/main/capturas/metadatos_google_sheets.svg)
+
 Lo más recomendable es que hagas una __copia de esta plantilla__ y la guardes en tu cuenta de __Google Drive__. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
 
 Una vez editada, descárgala en formato __CSV__ a tu equipo.
