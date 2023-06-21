@@ -3,7 +3,7 @@
 
 Para facilitar su edición se ha creado una **plantilla de prueba** en [Google Sheets](https://docs.google.com/spreadsheets/d/1nN_k4JQB4LJraIzns7WcM3OXK-xxGMQhW1shMssflNM/edit?usp=sharing). 
 
-![](https://github.com/lpitac/fiador/blob/main/capturas/metadatos_google_sheets.png)
+![](https://github.com/lpitac/fiador/blob/main/capturas/metados_google_sheets.png)
 
 Lo más recomendable es que hagas una **copia de esta plantilla** y la guardes en tu cuenta de **Google Drive**. De este modo podrás editarla en línea, lo cual simplifica el proceso ya que se ha optimizado para facilitar su uso (campos desplegables, relleno automático, ...). 
 
