@@ -1,6 +1,6 @@
 # Bienvenid@ a la wiki de Fiador
 
-<h1 align="center"><img src="https://github.com/lpitac/fiador/blob/main/portada_fiador.svg"></h1>
+<h1 align="center"><img src="https://github.com/lpitac/fiador/blob/main/capturas/portada_fiador.svg"></h1>
 
 ## ¿Qué es Fiador?
 __Fiador__ es un software libre escrito en [Python](https://www.python.org) que permite _hilar_ una __colección de objetos digitales__ y sus __metadatos__ en formato __CSV__, para crear un sitio web basado en la plantilla [___Exposición Virtual___](https://github.com/lpitac/exposicion).
